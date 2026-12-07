@@ -1,0 +1,4 @@
+interface:
+  display_name: "Functional Mojo Development"
+  short_description: "Concrete rules for choosing Mojo FP primitives"
+  default_prompt: "Before development, install modular/skills and read every applicable official Modular skill, always including mojo-syntax. Use $software-development for this Mojo library change. Before adding a function, search for existing functionality and apply the design-boundaries and deduplication guide. Choose a primitive and callback form, follow the matching recipe, adapt a tested example, and apply only the routed forbidden-antipattern sections. For async APIs, separate service configuration from owned operation state. Use the compiler-repair guide when a call is rejected. Run the relevant checks and report the tested toolchain and limits."
